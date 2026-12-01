@@ -10,11 +10,11 @@ author_profile: false
 
 I have been deep diving into Martingale Posteriors recently and I have recorded a recent presentation I did on the topic. The video provides a 40 minute overview of what makes Martingale Posteriors Bayesian, how to construct them, and what could be next for the field. I hope you find it interesting and learn something new!
 
-<iframe
-  width="100%"
-  height="50"
-  src="https://www.youtube.com/embed/qGYfIRTaeVM"
-  title="An Introduction to Martingale Posteriors"
-  frameborder="0"
-  allowfullscreen>
-</iframe>
+<div style="width: 100%; aspect-ratio: 16 / 9;">
+  <iframe
+    src="https://www.youtube.com/embed/qGYfIRTaeVM"
+    title="An Introduction to Martingale Posteriors"
+    style="width: 100%; height: 100%; border: 0;"
+    allowfullscreen>
+  </iframe>
+</div>
