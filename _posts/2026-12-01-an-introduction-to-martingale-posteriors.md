@@ -1,9 +1,9 @@
 ---
-title: 'An introduction to Deep Adaptive Design (DAD)'
-date: 2026-07-10
-permalink: /posts/2026/07/DAD/
+title: 'An introduction to Martingale Posteriors'
+date: 2026-12-01
+permalink: /posts/2026/12/MP/
 tags:
-  - BED
+  - Martingale Posteriors
   - ML
 author_profile: false
 ---
