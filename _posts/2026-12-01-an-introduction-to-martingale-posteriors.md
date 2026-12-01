@@ -12,7 +12,7 @@ I have been deep diving into Martingale Posteriors recently and I have recorded 
 
 <iframe
   width="100%"
-  height="400"
+  height="50"
   src="https://www.youtube.com/embed/qGYfIRTaeVM"
   title="An Introduction to Martingale Posteriors"
   frameborder="0"
